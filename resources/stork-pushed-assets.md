@@ -254,6 +254,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | DRVUSDCMARK | 0.5s | 0.5% |
 | ENAUSDC | 0.5s | 0.5% |
 | ENAUSDCMARK | 0.5s | 0.5% |
+| ETHFIUSDC | 0.5s | 0.5% |
+| ETHFIUSDCMARK | 0.5s | 0.5% |
 | ETHUSDC | 0.5s | 0.5% |
 | ETHUSDCMARK | 0.5s | 0.5% |
 | HYPEUSDC | 0.5s | 0.5% |
@@ -266,6 +268,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | NEARUSDCMARK | 0.5s | 0.5% |
 | ONDOUSDC | 0.5s | 0.5% |
 | ONDOUSDCMARK | 0.5s | 0.5% |
+| PEARLUSDC | 0.5s | 0.5% |
+| PEARLUSDCMARK | 0.5s | 0.5% |
 | PUMPUSDC | 0.5s | 0.5% |
 | PUMPUSDCMARK | 0.5s | 0.5% |
 | SOLUSDC | 0.5s | 0.5% |
@@ -282,6 +286,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | XMRUSDCMARK | 0.5s | 0.5% |
 | XRPUSDC | 0.5s | 0.5% |
 | XRPUSDCMARK | 0.5s | 0.5% |
+| XTENUSDC | 0.5s | 0.5% |
+| XTENUSDCMARK | 0.5s | 0.5% |
 | ZECUSDC | 0.5s | 0.5% |
 | ZECUSDCMARK | 0.5s | 0.5% |
 | ZROUSDC | 0.5s | 0.5% |
@@ -313,6 +319,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | DRVUSDCMARK | 1s | 0.5% |
 | ENAUSDC | 1s | 0.5% |
 | ENAUSDCMARK | 1s | 0.5% |
+| ETHFIUSDC | 1s | 0.5% |
+| ETHFIUSDCMARK | 1s | 0.5% |
 | ETHUSDC | 1s | 0.5% |
 | ETHUSDCMARK | 1s | 0.5% |
 | HOOD_24_5_USDC | 1s | 0.5% |
@@ -327,6 +335,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | NVDA_24_5_USDC | 1s | 0.5% |
 | ONDOUSDC | 1s | 0.5% |
 | ONDOUSDCMARK | 1s | 0.5% |
+| PEARLUSDC | 1s | 0.5% |
+| PEARLUSDCMARK | 1s | 0.5% |
 | PUMPUSDC | 1s | 0.5% |
 | PUMPUSDCMARK | 1s | 0.5% |
 | SOLUSDC | 1s | 0.5% |
@@ -347,6 +357,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | XMRUSDCMARK | 1s | 0.5% |
 | XRPUSDC | 1s | 0.5% |
 | XRPUSDCMARK | 1s | 0.5% |
+| XTENUSDC | 1s | 0.5% |
+| XTENUSDCMARK | 1s | 0.5% |
 | ZECUSDC | 1s | 0.5% |
 | ZECUSDCMARK | 1s | 0.5% |
 | ZROUSDC | 1s | 0.5% |
