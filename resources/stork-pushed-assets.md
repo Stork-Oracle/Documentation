@@ -260,6 +260,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | ETHUSDCMARK | 0.5s | 0.5% |
 | HYPEUSDC | 0.5s | 0.5% |
 | HYPEUSDCMARK | 0.5s | 0.5% |
+| LINKUSDC | 0.5s | 0.5% |
+| LINKUSDCMARK | 0.5s | 0.5% |
 | LITUSDC | 0.5s | 0.5% |
 | LITUSDCMARK | 0.5s | 0.5% |
 | MONUSDC | 0.5s | 0.5% |
@@ -326,6 +328,8 @@ Want access to a price feed on-chain that we're not pushing? See the [Putting Da
 | HOOD_24_5_USDC | 1s | 0.5% |
 | HYPEUSDC | 1s | 0.5% |
 | HYPEUSDCMARK | 1s | 0.5% |
+| LINKUSDC | 1s | 0.5% |
+| LINKUSDCMARK | 1s | 0.5% |
 | LITUSDC | 1s | 0.5% |
 | LITUSDCMARK | 1s | 0.5% |
 | MONUSDC | 1s | 0.5% |
